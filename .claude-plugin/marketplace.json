@@ -62,8 +62,8 @@
       "category": "theme"
     },
     {
-      "name": "sagrada-familia-theme",
-      "source": "./plugins/sagrada-familia-theme",
+      "name": "cordoba-theme",
+      "source": "./plugins/cordoba-theme",
       "category": "theme"
     },
     {

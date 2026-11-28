@@ -1,0 +1,12 @@
+{
+  "name": "cordoba-theme",
+  "version": "0.1.0",
+  "description": "A Cordoba look for Claude that follows your light or dark mode: the Mezquita with its bell tower and horseshoe doors, and a courtyard arcade of red and white arches with orange trees, by day or floodlit at night, with frosted-glass panels behind the text.",
+  "author": {
+    "name": "malenaaza",
+    "url": "https://github.com/malenaaza"
+  },
+  "homepage": "https://github.com/malenaaza/pretty-mods",
+  "repository": "https://github.com/malenaaza/pretty-mods",
+  "license": "MIT"
+}
