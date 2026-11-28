@@ -47,6 +47,26 @@
       "category": "theme"
     },
     {
+      "name": "machu-picchu-theme",
+      "source": "./plugins/machu-picchu-theme",
+      "category": "theme"
+    },
+    {
+      "name": "huacachina-theme",
+      "source": "./plugins/huacachina-theme",
+      "category": "theme"
+    },
+    {
+      "name": "alhambra-theme",
+      "source": "./plugins/alhambra-theme",
+      "category": "theme"
+    },
+    {
+      "name": "cordoba-theme",
+      "source": "./plugins/cordoba-theme",
+      "category": "theme"
+    },
+    {
       "name": "now-playing",
       "source": "./plugins/now-playing",
       "category": "extras"
